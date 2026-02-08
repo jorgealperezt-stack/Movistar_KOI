@@ -1,0 +1,42 @@
+[
+    {
+        "id": "01",
+        "nombre": "Alex Villarejo",
+        "salario": 120000.0,
+        "nick": "Myrwn",
+        "rol": "TOP",
+        "pais": "Espa\u00f1a"
+    },
+    {
+        "id": "02",
+        "nombre": "Javier Prades",
+        "salario": 250000.0,
+        "nick": "Elyoya",
+        "rol": "JUNGLE",
+        "pais": "Espa\u00f1a"
+    },
+    {
+        "id": "04",
+        "nombre": "David Mart\u00ednez",
+        "salario": 140000.0,
+        "nick": "Supa",
+        "rol": "ADC",
+        "pais": "Espa\u00f1a"
+    },
+    {
+        "id": "05",
+        "nombre": "\u00c1lvaro Fern\u00e1ndez",
+        "salario": 110000.0,
+        "nick": "Alvaro",
+        "rol": "SUPPORT",
+        "pais": "Espa\u00f1a"
+    },
+    {
+        "id": "03",
+        "nombre": "Joseph Joon Pyun",
+        "salario": 330000.000,
+        "nick": "Jojopyun",
+        "rol": "MID",
+        "pais": "Canada"
+    }
+]

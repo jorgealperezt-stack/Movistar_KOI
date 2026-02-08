@@ -1,0 +1,23 @@
+[
+    {
+        "id": "S01",
+        "nombre": "Melzhet",
+        "salario": 160.0,
+        "cargo": "Head Coach",
+        "especialidad": "Liderazgo / Draft"
+    },
+    {
+        "id": "S02",
+        "nombre": "Jes\u00fas P\u00e9rez (Falco)",
+        "salario": 80.0,
+        "cargo": "Assistant Coach",
+        "especialidad": "Macro Game"
+    },
+    {
+        "id": "S03",
+        "nombre": "Eder",
+        "salario": 50.0,
+        "cargo": "Analista",
+        "especialidad": "Early Game / Rutas"
+    }
+]
